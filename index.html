@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey Form</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div id="form-container">
+
+    <h1 id="title">Survey Form</h1>
+    <p id="description">Please fill out this survey to help us improve our service.</p>
+
+    <form id="survey-form">
+
+      <label id="name-label" for="name">Name</label>
+      <input id="name" type="text" name="name" placeholder="Enter your full name" required />
+
+      <label id="email-label" for="email">Email</label>
+      <input id="email" type="email" name="email" placeholder="Enter your email" required />
+
+      <label id="number-label" for="number">Age</label>
+      <input id="number" type="number" name="age" placeholder="Enter your age" min="18" max="100" required />
+
+      <label for="dropdown">Favorite Programming Language</label>
+      <select id="dropdown" name="language">
+        <option value="javascript">JavaScript</option>
+        <option value="python">Python</option>
+        <option value="java">Java</option>
+      </select>
+
+      <label>Do you prefer front-end or back-end development?</label>
+      <div class="option-group">
+        <label><input type="radio" name="development" value="frontend"> Front-end</label>
+        <label><input type="radio" name="development" value="backend"> Back-end</label>
+      </div>
+
+      <label>What technologies do you work with? (Select all that apply)</label>
+      <div class="option-group">
+        <label><input type="checkbox" name="tech" value="html"> HTML</label>
+        <label><input type="checkbox" name="tech" value="css"> CSS</label>
+        <label><input type="checkbox" name="tech" value="javascript"> JavaScript</label>
+      </div>
+
+      <label for="comments">Additional Comments</label>
+      <textarea id="comments" name="comments" placeholder="Enter any additional comments"></textarea>
+
+      <button id="submit" type="submit">Submit</button>
+
+    </form>
+  </div>
+
+</body>
+
+</html>
